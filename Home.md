@@ -1,7 +1,9 @@
 
 <p align="center"><img width="50%" src="https://raw.githubusercontent.com/DEAL-US/Silence/master/img/logo.svg" alt="Silence logo"></p>
 
-Welcome to the Silence wiki! Please check out these pages to learn how to install Silence, create, configure and run a project:
+Welcome to the Silence wiki! 
+
+Please check out these pages to learn how to install Silence, create, configure and run a project:
 * [[Installation]]
 * [[Creating a new project]]
 * [[Setting up and running your project]]
@@ -16,4 +18,5 @@ More information on endpoints:
 Authentication and access restrictions:
 * [[Register and login]]
 * [[Banning or deactivating users]]
-* [[Restricting endpoint access]]
+* [[Restricting endpoint acce
+ss]]

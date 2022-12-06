@@ -121,23 +121,23 @@ You can combine multiple endpoints in a single JSON file for convenience. For ex
 ```json
 {
     "getAll": {
-        [...]
+        ...
     },
 
     "getById": {
-        [...]
+        ...
     },
 
     "create": {
-        [...]
+        ...
     },
 
     "update": {
-        [...]
+        ...
     },
 
     "delete": {
-        [...]
+        ...
     } 
 }
 ```

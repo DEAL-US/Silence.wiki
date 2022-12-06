@@ -114,3 +114,30 @@ An example of an endpoint to delete a Department by its departmentId is as follo
   "description": "Seletes an existing department by its primary key"
 } 
 ```
+
+## Defining multiple endpoints in one file
+You can combine multiple endpoints in a single JSON file for convenience. For example, if you wanted to define all previously shown endpoints in a file `endpoints/departments.json`, you could do so like this:
+
+```json
+{
+    "getAll": {
+        [...]
+    },
+
+    "getById": {
+      [...]
+    },
+
+    "create": {
+        [...]
+    },
+
+    "update": {
+        [...]
+    },
+
+    "delete": {
+        [...]
+    } 
+}
+```

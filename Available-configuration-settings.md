@@ -1,4 +1,4 @@
-The settings for your project can be found in the `settings.py` filr. The available configuration parameters are:
+The settings for your project can be found in the `settings.py` file. The available configuration parameters are:
 
 - `SECRET_KEY` Random string used for signing session tokens and Flask security. Generated automatically upon project creation when using `silence new`. **No default is provided** and not setting one will result in an error.
 - `DEBUG_ENABLED` Controls whether debug messages and Flask's debug mode are active (bool, default: `False`)

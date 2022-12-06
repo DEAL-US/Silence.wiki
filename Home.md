@@ -18,5 +18,4 @@ More information on endpoints:
 Authentication and access restrictions:
 * [[Register and login]]
 * [[Banning or deactivating users]]
-* [[Restricting endpoint acce
-ss]]
+* [[Restricting endpoint access]]

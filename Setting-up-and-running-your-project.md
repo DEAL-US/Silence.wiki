@@ -5,7 +5,9 @@ All configuration settings are defined in your project's `settings.py` file. A s
 
 ## Creating the database
 
-https://user-images.githubusercontent.com/45563306/209116839-73032298-be3b-4571-8a28-dfbff7d907f6.mp4
+
+<video src="https://user-images.githubusercontent.com/45563306/209120491-ba8b4eb6-6167-44fe-af8d-fe83005263ec.mp4"></video>
+
 
 
 Silence provides the `silence createdb` command to automatically execute any number of SQL scripts to create your database and/or set it to a controlled initial state. 

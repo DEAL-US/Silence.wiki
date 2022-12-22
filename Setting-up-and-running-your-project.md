@@ -5,11 +5,7 @@ All configuration settings are defined in your project's `settings.py` file. A s
 
 ## Creating the database
 
-
-
-![](https://user-images.githubusercontent.com/45563306/209121173-89e03356-41df-4c4f-9b47-2b09bbff712b.mp4)
-
-
+[**Click here to see a tutorial video about this section!**](https://videos.us.es/media/Silence%3A%20Creating%20the%20database%20in%20a%20project/1_dtbtxhh4?lang=en)
 
 Silence provides the `silence createdb` command to automatically execute any number of SQL scripts to create your database and/or set it to a controlled initial state. 
 
@@ -22,6 +18,9 @@ SQL_SCRIPTS = ["create_tables.sql", "populate_database.sql"]
 Once this has been configured, `silence createdb` will execute the specified files in the desired order, using the connection and database/schema specified in `DB_CONN`. 
 
 ## Auto-generating endpoints and JS files for your API
+
+[**Click here to see a tutorial video about this section!**](https://videos.us.es/media/Silence%3A%20Auto-generating%20endpoints%20and%20tests/1_emb5wfuh?lang=en)
+
 Silence also offers a tool to generate basic CRUD operations for all tables present in your database.
 By running the `silence createapi` command, Silence will create a `/endpoints/default` folder and populate it with a .json file for each table in the database, implementing a basic CRUD for it. Silence will refrain from automatically generating an endpoint that you have already defined somewhere else.
 

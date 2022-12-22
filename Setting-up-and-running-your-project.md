@@ -6,7 +6,8 @@ All configuration settings are defined in your project's `settings.py` file. A s
 ## Creating the database
 
 
-<video src="https://user-images.githubusercontent.com/45563306/209120491-ba8b4eb6-6167-44fe-af8d-fe83005263ec.mp4"></video>
+
+![](https://user-images.githubusercontent.com/45563306/209121173-89e03356-41df-4c4f-9b47-2b09bbff712b.mp4)
 
 
 

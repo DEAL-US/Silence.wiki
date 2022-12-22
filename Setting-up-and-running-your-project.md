@@ -4,6 +4,10 @@ Once you have created a new project, you'll want to configure it so that it has 
 All configuration settings are defined in your project's `settings.py` file. A set of reasonable defaults is provided, however, it is only a subset of all available settings. Please, check out the [page on all available configuration settings](Available-configuration-settings) for more details.
 
 ## Creating the database
+
+https://user-images.githubusercontent.com/45563306/209116839-73032298-be3b-4571-8a28-dfbff7d907f6.mp4
+
+
 Silence provides the `silence createdb` command to automatically execute any number of SQL scripts to create your database and/or set it to a controlled initial state. 
 
 To use this command, put the `.sql` files that you want it to run inside the project's `sql/` folder, and change the `SQL_SCRIPTS` configuration parameter accordingly in `settings.py` to reflect which files you want it to run and in which order, for example:

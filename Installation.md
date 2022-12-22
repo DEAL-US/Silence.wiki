@@ -10,4 +10,6 @@ If these are fulfilled, Silence can be installed from the Python Package Index (
 
 Once you have installed Silence, check out these sections to get started!
 
-[add links here]
+* [[Creating a new project]]
+* [[Setting up and running your project]]
+* [[Available configuration settings]]

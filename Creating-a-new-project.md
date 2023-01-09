@@ -1,4 +1,4 @@
-[**Click here to see a tutorial video about this section!**](https://videos.us.es/media/Silence%3A%20Creating%20a%20new%20project/1_wfp76bas?lang=en)
+[**Click here to watch a tutorial video about this section!**](https://videos.us.es/media/Silence%3A%20Creating%20a%20new%20project/1_wfp76bas?lang=en)
 
 Once Silence has been installed via pip, the `silence` command becomes available. To create a new project, run `silence new <name>`, where `<name>` is the name of the new project.
 

@@ -10,7 +10,7 @@ Additionally, you can add the following optional properties to an endpoint:
 * **description**: Short textual description for this endpoint.
 * **request_body_params**: A list of expected parameters in the request body when using `POST` or `PUT`. These can be sent encoded in the usual HTTP form format or in JSON.
 * **auth_required**: boolean, whether a user must be authenticated to use this endpoint (default: `false`).
-* **allowed_roles**: List of user roles that are allowed to use this endpoint (see: [Restricting endpoint access](Restricting-endpoint-access)). Default: `["*"]`, which means no restrictions.
+* **allowed_roles**: List of user roles that are allowed to use this endpoint (see: [Restricting endpoint access](Silence-2-–-Restricting-endpoint-access)). Default: `["*"]`, which means no restrictions.
 
 Endpoints must be defined in JSON files inside the project's `endpoints/` folder. Each folder may contain more than one endpoint.
 

@@ -1,4 +1,4 @@
-Silence includes two default endpoints that can be used to handle authentication: `/login` and `/register`. In order to use them, **you must configure the `USER_AUTH_DATA` parameter** in your [project's settings](Available-configuration-settings) to let Silence know which table in your schema contains your user's data, as well as the columns of that table that are used as identifier and password.
+Silence includes two default endpoints that can be used to handle authentication: `/login` and `/register`. In order to use them, **you must configure the `USER_AUTH_DATA` parameter** in your [project's settings](Silence-2-–-Available-configuration-settings) to let Silence know which table in your schema contains your user's data, as well as the columns of that table that are used as identifier and password.
 
 For example, let us assume that you have a `Users` table containing the columns `(userId, username, password, email)` and that you want to set up your project to use `username` as the identifier field and `password` as the password field. The correct configuration in this case would be:
 
@@ -36,7 +36,7 @@ Content-Type: application/json
 }
 ```
 
-On a successful registration, Silence returns the generated user's data and a session token. This token is used to access restricted endpoints, see [Restricting endpoint access](Restricting-endpoint-access).
+On a successful registration, Silence returns the generated user's data and a session token. This token is used to access restricted endpoints, see [Restricting endpoint access](Silence-2-–-Restricting-endpoint-access).
 
 Future attempts to register with the same identifier will meet an error:
 

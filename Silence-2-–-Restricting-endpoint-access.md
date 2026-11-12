@@ -1,4 +1,4 @@
-Access to individual endpoints can be restricted on an is-logged or has-role basis. The way to prove authorization is to send a [session token](Register-and-login) when trying to access a restricted endpoint, through an HTTP `Token` header.
+Access to individual endpoints can be restricted on an is-logged or has-role basis. The way to prove authorization is to send a [session token](Silence-2-–-Register-and-login) when trying to access a restricted endpoint, through an HTTP `Token` header.
 
 ## Restrict access to logged users
 
@@ -36,7 +36,7 @@ Token: .eJwl[...]WKXc
 ]
 ```
 
-Session tokens are provided by [the `/register` and `/login` endpoints](Register-and-login) under the `"sessionToken"` response field, and they remain valid for the duration specified in the `MAX_TOKEN_AGE` setting. If the user tries to access a restricted endpoint without providing a valid session token, the server responds with a 401 HTTP code:
+Session tokens are provided by [the `/register` and `/login` endpoints](Silence-2-–-Register-and-login) under the `"sessionToken"` response field, and they remain valid for the duration specified in the `MAX_TOKEN_AGE` setting. If the user tries to access a restricted endpoint without providing a valid session token, the server responds with a 401 HTTP code:
 
 ```json
 GET /api/departments

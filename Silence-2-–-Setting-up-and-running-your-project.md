@@ -1,7 +1,7 @@
 Once you have created a new project, you'll want to configure it so that it has the right settings and data.
 
 ## Configuring your project
-All configuration settings are defined in your project's `settings.py` file. A set of reasonable defaults is provided, however, it is only a subset of all available settings. Please, check out the [page on all available configuration settings](Available-configuration-settings) for more details.
+All configuration settings are defined in your project's `settings.py` file. A set of reasonable defaults is provided, however, it is only a subset of all available settings. Please, check out the [page on all available configuration settings](Silence-2-–-Available-configuration-settings) for more details.
 
 ## Creating the database
 
@@ -26,7 +26,7 @@ By running the `silence createapi` command, Silence will create a `/endpoints/de
 
 To use this feature, make sure that your database already contains the desired tables, as explained in the previous section.
 
-If you want to manually define your endpoints, or just want more information on how they are defined, please see [Endpoint definition format](Endpoint-definition-format).
+If you want to manually define your endpoints, or just want more information on how they are defined, please see [Endpoint definition format](Silence-2-–-Endpoint-definition-format).
 
 ## Static web server
 Silence also serves as a web server for static files (unless explicitly disabled via the `RUN_WEB` setting). The `web/` folder inside your project is the web root, and thus you can place your web application there to be deployed by Silence.

@@ -6,7 +6,7 @@ This will download an example project template that you can adapt to your needs.
 
 Alternatively, you can use `silence new <name> --blank` to download a blank template, or `silence new --url <url-to-a-repo>` to download a project hosted in the specified repository.
 
-Once you have created a new project, make sure to [configure it properly, and then run it!](Setting-up-and-running-your-project)
+Once you have created a new project, make sure to [configure it properly, and then run it!](Silence-2-–-Setting-up-and-running-your-project)
 
 ## Project templates
 We have a variety of different examples implemented using Silence, which we call templates. You can find a list of all available templates using `silence list-templates`, and download one as shown previously.

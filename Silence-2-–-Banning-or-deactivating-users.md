@@ -13,4 +13,4 @@ USER_AUTH_DATA = {
 
 Once this column has specified, Silence will only allow users who are active to log in.
 
-This behavior can also be turned off using the `CHECK_USER_IS_ACTIVE` [configuration parameter](Available-configuration-settings).
+This behavior can also be turned off using the `CHECK_USER_IS_ACTIVE` [configuration parameter](Silence-2-–-Available-configuration-settings).

@@ -22,7 +22,7 @@ silence list-templates
 
 ```text
 Templates of the frontend (silence new --template <name>):
-    · ez-ui (default) v1.1.2: Frontend with ez-ui: a first page (index.html) ready to grow
+    · ez-ui (default) v1.3.0: Frontend with ez-ui: a first page (index.html) ready to grow
     · blank v1.0.1: Only web/index.html
 Admin panel: DEAL-US/silence-v3-admin-panel-uikit v1.3.0
 ```
@@ -58,7 +58,7 @@ silence run
 ```
 
 ```text
-Silence v3.0.1
+Silence v3.1.0
 The database is not configured yet (no database selected): set it up in the admin panel.
 Web app:      http://127.0.0.1:8080/
 API:          http://127.0.0.1:8080/api

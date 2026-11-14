@@ -58,7 +58,7 @@ silence run
 ```
 
 ```text
-Silence v3.0.0
+Silence v3.0.1
 The database is not configured yet (no database selected): set it up in the admin panel.
 Web app:      http://127.0.0.1:8080/
 API:          http://127.0.0.1:8080/api

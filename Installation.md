@@ -16,13 +16,13 @@ Silence 3 is installed from its release in GitHub. (In PyPI, `silence` is still 
 On **Windows** (PowerShell):
 
 ```powershell
-py -m pip install https://github.com/DEAL-US/Silence/archive/refs/tags/v3.1.0.zip
+py -m pip install https://github.com/DEAL-US/Silence/archive/refs/tags/v3.1.1.zip
 ```
 
 On **Linux** or **macOS**:
 
 ```bash
-python3 -m pip install https://github.com/DEAL-US/Silence/archive/refs/tags/v3.1.0.zip
+python3 -m pip install https://github.com/DEAL-US/Silence/archive/refs/tags/v3.1.1.zip
 ```
 
 Check that it works:
@@ -31,7 +31,7 @@ Check that it works:
 silence --version
 ```
 
-It prints `Silence v3.1.0` (or the version that you installed).
+It prints `Silence v3.1.1` (or the version that you installed).
 
 ### "silence" is not recognized
 
@@ -51,7 +51,7 @@ The same command, with the version of the new release in the URL (`--upgrade` re
 that is installed):
 
 ```powershell
-py -m pip install --upgrade https://github.com/DEAL-US/Silence/archive/refs/tags/v3.1.0.zip
+py -m pip install --upgrade https://github.com/DEAL-US/Silence/archive/refs/tags/v3.1.1.zip
 ```
 
 (`python3 -m pip …` on Linux.) Once Silence 3 is in PyPI, Silence tells you when it starts if

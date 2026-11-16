@@ -93,6 +93,8 @@ A `GET` whose route ends with a param (`/departments/$departmentId`) and finds n
 
   A param that is not sent is left out of the `INSERT` if its column is optional (it accepts `NULL`, has a `DEFAULT` or is `AUTO_INCREMENT`), so the database uses its default. If it is required, the answer is a `400`: `Missing parameter 'email' in the request body`.
 
+  An empty value (`""`) for a column that accepts `NULL` is stored as `NULL`, in a `POST` and in a `PUT`: an HTML form cannot send `NULL` (an empty field, or the empty option of a `<select>`, sends `""`).
+
 - **`PUT`** (an `UPDATE`) is a partial update: the columns that are not sent keep their value.
 
   ```text

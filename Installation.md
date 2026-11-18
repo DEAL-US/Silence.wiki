@@ -10,19 +10,19 @@ any build tool.
 
 ## Installing Silence
 
-Silence 3 is installed from its release in GitHub. (In PyPI, `silence` is still Silence 2 for now:
-`pip install silence` would install Silence 2.)
+Silence 3 is installed from GitHub, from its branch `stable`, which is always its latest release.
+(In PyPI, `silence` is still Silence 2 for now: `pip install silence` would install Silence 2.)
 
 On **Windows** (PowerShell):
 
 ```powershell
-py -m pip install https://github.com/DEAL-US/Silence/archive/refs/tags/v3.1.2.zip
+py -m pip install --upgrade https://github.com/DEAL-US/Silence/archive/refs/heads/stable.zip
 ```
 
 On **Linux** or **macOS**:
 
 ```bash
-python3 -m pip install https://github.com/DEAL-US/Silence/archive/refs/tags/v3.1.2.zip
+python3 -m pip install --upgrade https://github.com/DEAL-US/Silence/archive/refs/heads/stable.zip
 ```
 
 Check that it works:
@@ -31,7 +31,7 @@ Check that it works:
 silence --version
 ```
 
-It prints `Silence v3.1.2` (or the version that you installed).
+It prints the version that you installed, e.g. `Silence v3.2.0`.
 
 ### "silence" is not recognized
 
@@ -47,16 +47,20 @@ it, that folder is not in your `PATH`:
 
 ## Updating
 
-The same command, with the version of the new release in the URL (`--upgrade` replaces the one
-that is installed):
+The same command: `--upgrade` replaces the installed Silence with the latest release, if it is a
+newer one (and does nothing otherwise).
 
 ```powershell
-py -m pip install --upgrade https://github.com/DEAL-US/Silence/archive/refs/tags/v3.1.2.zip
+py -m pip install --upgrade https://github.com/DEAL-US/Silence/archive/refs/heads/stable.zip
 ```
 
-(`python3 -m pip …` on Linux.) Once Silence 3 is in PyPI, Silence tells you when it starts if
-there is a newer version (`server.check_updates` in `silence.json`). The admin panel and the
-template of a project are updated separately (`silence admin update`, see [[Command line]]).
+(`python3 -m pip …` on Linux and macOS.) When it starts, Silence tells you if there is a newer
+version, with the command that updates it (`server.check_updates` in `silence.json`), and so does
+*Overview → Versions* in the admin panel. The admin panel and the template of a project are updated
+separately (`silence admin update`, see [[Command line]]).
+
+For a given version, use the zip of its tag instead, e.g.
+`https://github.com/DEAL-US/Silence/archive/refs/tags/v3.2.0.zip`.
 
 ## Silence 2
 
